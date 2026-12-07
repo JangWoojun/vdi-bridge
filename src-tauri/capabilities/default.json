@@ -1,0 +1,14 @@
+{
+  "identifier": "default",
+  "description": "로컬 기본 창에서 프로젝트와 패키지를 관리하고 파일 드롭 결과를 받습니다.",
+  "windows": ["main"],
+  "permissions": [
+    "allow-diagnostics",
+    "allow-set-role",
+    "allow-operation",
+    "allow-cancel",
+    "allow-network",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten"
+  ]
+}

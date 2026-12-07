@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="224" viewBox="0 0 1120 224" role="img" aria-labelledby="title">
+  <title id="title">VDI Bridge</title>
+  <rect width="1120" height="224" rx="20" fill="#1C1D20"/>
+  <g transform="translate(56 64) scale(1.5)">
+    <rect width="64" height="64" rx="14" fill="#DC2828"/>
+  <path fill="#FFFFFF" d="M12 20h40v25H42v-5a10 10 0 0 0-20 0v5H12z"/>
+  </g>
+  <text x="180" y="135" fill="#F4F4F3" font-family="system-ui, sans-serif" font-size="68" font-weight="700" letter-spacing="-3">VDI Bridge</text>
+  <g fill="none" stroke="#3A3C40" stroke-width="2">
+    <path d="M620 166h80c56 0 56-108 112-108h252"/>
+    <path d="M620 176h90c56 0 56-108 112-108h242"/>
+    <path d="M620 186h100c56 0 56-108 112-108h232"/>
+  </g>
+  <path d="M620 156h70c56 0 56-108 112-108h262" fill="none" stroke="#F47575" stroke-width="3"/>
+  <g fill="#1C1D20" stroke="#F47575" stroke-width="3"><circle cx="620" cy="156" r="6"/><circle cx="1064" cy="48" r="6"/></g>
+</svg>

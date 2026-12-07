@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-operation"
+description = "Enables the operation command without any pre-configured scope."
+commands.allow = ["operation"]
+
+[[permission]]
+identifier = "deny-operation"
+description = "Denies the operation command without any pre-configured scope."
+commands.deny = ["operation"]

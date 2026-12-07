@@ -1,0 +1,36 @@
+[package]
+name = "vdibridge"
+version = "1.0.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+tauri = { version = "2.13", features = [] }
+serde = { version = "1", features = ["derive"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+sha2 = "0.10"
+anyhow = "1.0.105"
+base64 = "0.22"
+serde_json = "1.0.156"
+tempfile = "3.27.0"
+uuid = { version = "1.29.3", features = ["v4"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-clipboard-manager = "2"
+dunce = "1.0.5"
+unicode-normalization = "0.1.26"
+ring = "0.17"
+hex = "0.4"
+rustls = { version = "0.23", default-features = false, features = ["std", "ring"] }
+cap-std = "3"
+cap-fs-ext = "3"
+fs2 = "0.4"
+keyring = { version = "3", features = ["apple-native", "windows-native"] }
+if-addrs = "0.15.0"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Security_Cryptography"] }
